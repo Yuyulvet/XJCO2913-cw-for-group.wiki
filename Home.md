@@ -1,0 +1,166 @@
+---
+
+## 1. Sprint Planning Meeting
+**Date**: 2025-2-24  
+**Time**: 10:00 AM - 11:30 AM  
+**Attendees**:
+Scrum Master: Zhan jiachen  
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
+Document Engineer: Li Qifeng
+
+### Agenda:
+1. Review product backlog priorities
+2. Break down Sprint 1 tasks
+3. Define API contracts between frontend/backend
+
+### Discussion:
+- **Backend Requirements**:
+  - Implement JWT-based user authentication system
+  - Design database schema for `Users` and `Scooters` tables
+  - Create booking API endpoints: `/bookings/start`, `/bookings/end`
+  - Mock scooter location data (CSV file integration)
+
+- **Frontend Requirements**:
+  - Registration/login page with form validation
+  - Map UI integration (Mapbox SDK) using mock coordinates
+  - Booking flow: "Start Ride" → Timer → "End Ride" buttons
+
+- **Agreements**:
+  - Use RESTful API standards
+  - Authentication headers format: `Bearer <token>`
+  - Coordinate system: WGS84 (latitude/longitude)
+
+### Action Items:
+| Task | Owner | Deadline |
+|------|-------|----------|
+| Set up SQLite database | Yuan Rui | 2025-2-27 |
+| Design login page UI | Yu Jinghao | 2023-2-27 |
+| Create API documentation | Yuan Rui / Yu Jinghao | 2023-2-28 |
+
+---
+
+## 2. Daily Standup 
+**Date**: 2025-2-28
+**Time**: 9:15 AM - 9:30 AM  
+**Attendees**:
+Scrum Master: Zhan jiachen  
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
+Document Engineer: Li Qifeng 
+
+### Updates:
+- **Yuan Rui (Backend)**:
+  - Completed: User model with email/password encryption
+  - Next: Implement token refresh mechanism
+  - Blockers: Need UI team's input on error code formats
+
+- **Yu Jinghao (Frontend)**:
+  - Completed: Login page layout
+  - Next: Connect login API
+  - Blockers: Waiting for `/auth/login` endpoint documentation
+
+- **Yuan Rui / Yu Jinghao**:
+  - Completed: Jest testing framework setup
+  - Next: Write auth API test cases
+
+### Decisions:
+- Agreed on HTTP error codes:
+  - `401 Unauthorized` for token issues
+  - `409 Conflict` for duplicate bookings
+
+---
+
+## 3. API Design Meeting
+**Date**: 2025-3-4  
+**Time**: 2:00 PM - 3:00 PM  
+**Attendees**: 
+Scrum Master: Zhan jiachen  
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
+Document Engineer: Li Qifeng 
+
+### Key Discussion Points:
+1. **Booking Endpoint Specifications**:
+```json
+// Request (POST /bookings/start)
+{
+  "user_id": "UUID",
+  "scooter_id": "UUID",
+  "start_time": "ISO8601"
+}
+
+// Response
+{
+  "booking_id": "UUID",
+  "estimated_cost": 2.50
+}
+```
+
+2. **Real-time Updates**:
+- Frontend will poll `/bookings/status` every 30s
+- Backend to calculate elapsed time/dynamic pricing
+
+3. **Edge Cases**:
+- Handle concurrent bookings for same scooter
+- Session timeout after 15min inactivity
+
+### Outcomes:
+- Swagger documentation to be hosted at `/api-docs`
+- Frontend will provide loading states during API calls
+
+---
+
+## 4. Sprint Review Preparation
+**Date**: 2025-3-8  
+**Time**: 4:00 PM - 5:00 PM  
+**Attendees**:
+Scrum Master: Zhan jiachen  
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
+Document Engineer: Li Qifeng 
+
+### Demo Checklist:
+1. User Registration Flow
+   - [x] Email validation
+   - [ ] Password strength meter
+
+2. Booking Simulation
+   - [x] Start booking with mock scooter
+   - [ ] End booking cost calculation
+
+3. Known Issues:
+   - Map markers disappear on zoom
+   - Database latency >500ms on bulk inserts
+
+### Feedback from PO:
+- Prioritize payment integration in Sprint 2
+- Add "Forgot Password" to MVP scope
+
+---
+
+## 5. Retrospective
+**Date**: 2025-3-10  
+**Time**: 10:00 AM - 10:45 AM  
+**Attendees**:
+Scrum Master: Zhan jiachen  
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
+Document Engineer: Li Qifeng 
+
+### What Went Well:
+- Daily standups kept team aligned
+- Git feature branch workflow prevented conflicts
+
+### Improvements:
+- Earlier involvement of QA in design phase
+- Need better API versioning strategy
+
+### Action Plan:
+- Adopt "contract-first" development in Sprint 2
+- Schedule pair programming for payment module
