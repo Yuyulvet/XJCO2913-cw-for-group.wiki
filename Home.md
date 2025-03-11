@@ -158,7 +158,7 @@ Document Engineer: Li Qifeng
 - Git feature branch workflow prevented conflicts
 
 ### Improvements:
-- Earlier involvement of QA in design phase
+- Earlier involvement of TE/DE in design phase
 - Need better API versioning strategy
 
 ### Action Plan:
