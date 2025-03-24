@@ -164,3 +164,47 @@ Document Engineer: Li Qifeng
 ### Action Plan:
 - Adopt "contract-first" development in Sprint 2
 - Schedule pair programming for payment module
+
+---
+
+## 6. Weekly Development Meeting Minutes
+
+**Date**: 2025-3-21  
+**Time**: 10:00 AM - 10:45 AM  
+**Attendees**:
+Scrum Master: Zhan jiachen  
+Frontend Engineer: Yu Jinghao  
+Backend Engineer: Yuan Rui  
+Test Engineer: Lu Yulin  
+Document Engineer: Li Qifeng 
+
+### Agenda
+1. Progress update on current development
+2. Current technical issues
+3. Next phase planning
+
+### Completed Work
+- Successfully integrated **Amap API** into local deployment environment  
+  ✅ Ensures real-time updates of map data within the application  
+  ✅ Completed stress testing for API stability
+
+### Issues Encountered
+- **Registration Page Bug**  
+  🔴 Intermittent server connection failures during user sign-up  
+  ⚠️ Temporary workaround: Manual server restart (not scalable)
+
+### Next Steps
+#### User-Facing Development
+1. **Priority**: Fix registration page connectivity issues  
+2. Implement **booking system synchronization** with existing scooters on map  
+
+#### Admin Panel Development
+1. Develop **user feedback analytics dashboard**  
+2. Enhance **real-time status updates**  
+
+### Action Items:
+| Task | Owner | Deadline |
+|------|-------|----------|
+| Fix registration API | Yuan Rui | 2025-3-30 |
+| Booking system integration | Yu Jinghao | 2023-3-30 |
+| Feedback dashboard prototype | Li Qifeng | 2023-3-31 |
