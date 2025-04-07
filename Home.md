@@ -208,3 +208,35 @@ Document Engineer: Li Qifeng
 | Fix registration API | Yuan Rui | 2025-3-30 |
 | Booking system integration | Yu Jinghao | 2023-3-30 |
 | Feedback dashboard prototype | Li Qifeng | 2023-3-31 |
+
+---
+
+## 7.Sprint Review Meeting - April 1, 2025
+
+**Date:** 2025-4-1  
+**Time:** 10:00 AM - 10:45 AM  
+**Attendees:**  
+- Scrum Master: **Zhan Jiachen**  
+- Frontend Engineer: **Yu Jinghao**  
+- Backend Engineer: **Yuan Rui**  
+- Test Engineer: **Lu Yulin**  
+- Document Engineer: **Li Qifeng**  
+
+### 🚨 Issues Identified
+1. **Configuration Loading Bug**  
+   - `npm run dev` fails to load configurations from `vite.config.js` *(Reported by: **Yuan Rui**)*  
+
+### ✅ Completed Tasks
+1. **Core Development Progress**  
+   - Basic implementation of program functionalities and page design completed *(All members)*  
+2. **Frontend Testing**  
+   - Unit tests developed for 6 Vue components using **Jest** and **Vue Test Utils** *(Lu Yulin)*  
+
+### 📅 Next Steps
+1. **Bug Resolution**  
+   - Fix `vite.config.js` configuration loading issue *(Owner: **Yuan Rui**)*  
+2. **Feature Enhancement**  
+   - Add and refine required program functionalities *(Owners: **Yuan Rui, Yu Jinghao**)*  
+3. **Testing Improvements**  
+   - Implement **Cypress** end-to-end testing to cover full user workflows *(Owner: **Lu Yulin**)*  
+   - Use **axios-mock-adapter** to mock backend APIs for reliable testing *(Owner: **Lu Yulin**)*  
