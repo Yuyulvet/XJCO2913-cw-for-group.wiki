@@ -294,8 +294,6 @@ Document Engineer: Li Qifeng
   - Third-party AMap library dependency instability
   - Incomplete API simulations affecting test reliability
 
----
-
 ### Next Steps
 1. **Testing Optimization**
    - Implement unified API mocking with axios-mock-adapter
