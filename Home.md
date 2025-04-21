@@ -211,7 +211,7 @@ Document Engineer: Li Qifeng
 
 ---
 
-## 7.Sprint Review Meeting - April 1, 2025
+## 7.Sprint Review Meeting
 
 **Date:** 2025-4-1  
 **Time:** 10:00 AM - 10:45 AM  
@@ -240,3 +240,74 @@ Document Engineer: Li Qifeng
 3. **Testing Improvements**  
    - Implement **Cypress** end-to-end testing to cover full user workflows *(Owner: **Lu Yulin**)*  
    - Use **axios-mock-adapter** to mock backend APIs for reliable testing *(Owner: **Lu Yulin**)*  
+
+---
+
+## 8. Sprint Review Meeting Minutes
+
+### Meeting Details
+**Date:** April 18, 2025  
+**Time:** 10:00 AM - 10:45 AM (UTC+8)  
+**Attendees:**
+- Scrum Master: Zhan Jiachen
+- Frontend Engineer: Yu Jinghao
+- Backend Engineer: Yuan Rui
+- Test Engineer: Lu Yulin
+- Document Engineer: Li Qifeng
+
+### Work Progress
+
+#### Frontend Development
+- **Bug Fixes:** Partially resolved frontend interface matching issues
+- **UI Optimization:** 
+  - Enhanced map positioning accuracy
+  - Improved user interaction experience
+- **Feature Development:**
+  - Added "Instant Rental" and "In-Store Rental" modes for vehicle services
+  - Refined electric scooter status descriptions
+
+#### Backend Development
+- **System Stability:** Resolved persistent backend server connection failures
+- **Core Module Delivery:** 
+  - Completed user authentication system integration
+  - Fixed Vue3/Vue2 compatibility issues affecting database communication
+- **Current Status:** 
+  - Basic functions (registration/login/console access) operational
+  - Pending: Advanced feature API integration (vehicle dispatch/order processing)
+
+#### Quality Assurance Report
+
+##### Testing Coverage and Issues
+| Component          | Coverage Highlights                                                                 | Identified Issues                                                                 |
+|--------------------|-------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| **Login.vue**      | Form validation, API calls, redirection logic                                      | Incomplete ElMessage simulation; Missing network error scenarios                  |
+| **ScooterMap.vue** | Map initialization, scooter list rendering, low-battery UI logic                   | Untested marker click events; Missing AMap data loading mocks                     |
+| **PaymentHistory** | Tab switching, status labels, pagination                                           | Untested payment details popup; Missing subscription cancellation confirmation    |
+| **Profile.vue**    | Edit mode toggle, password validation, phone format checks                         | Unverified API save scenarios                                                     |
+| **Register.vue**   | User/admin type switching, password matching logic                                 | Missing admin invite code validation                                              |
+
+#### Quality Metrics
+- **Coverage:** 
+  - Core logic: 78% 
+  - Base rendering: 95%
+- **Critical Risks:** 
+  - Third-party AMap library dependency instability
+  - Incomplete API simulations affecting test reliability
+
+---
+
+### Next Steps
+1. **Testing Optimization**
+   - Implement unified API mocking with axios-mock-adapter
+   - Expand boundary condition testing (invalid emails, long usernames)
+   - Develop Cypress E2E test suites for core workflows
+
+2. **Feature Development**
+   - Prioritize advanced API integration for backend systems
+   - Address frontend test coverage gaps in interactive elements
+
+3. **Risk Mitigation**
+   - Establish fallback strategy for AMap dependencies
+   - Schedule peer review for critical authentication modules
+
+---
