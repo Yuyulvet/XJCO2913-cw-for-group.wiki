@@ -9,7 +9,7 @@
 | Improve user interaction experience                                   | Yu Jinghao       | ✅         |
 | Add instant rental and in-store rental modes for service               | Yu Jinghao       | ✅         |
 | Optimize e-scooter status descriptions                                | Yu Jinghao       | ✅         |
-| Consider using v-model.lazy                                           | Yu Jinghao       | ❌         |
+| Consider using v-model.lazy                                           | Yu Jinghao       | ✅         |
 | Implement BCrypt encryption for password security                     | Yuan Rui         | ✅         |
 | Achieve distributed session management through Redis                  | Yuan Rui         | ✅         |
 | Bridge API alignment using Swagger documentation                       | Yuan Rui         | ✅         |
@@ -17,21 +17,21 @@
 | Integrate user authentication module                                  | Yuan Rui         | ✅         |
 | Fix Vue3/Vue2 compatibility issues                                    | Yuan Rui         | ✅         |
 | Implement user registration/login/console access                       | Yuan Rui         | ✅         |
-| Add device reservation functionality                                  | Yuan Rui         | ❌         |
-| Develop payment system                                                | Yuan Rui         | ❌         |
-| Integrate advanced features (vehicle dispatch, order processing)      | Yuan Rui         | ❌         |
+| Add device reservation functionality                                  | Yuan Rui         | ✅         |
+| Develop payment system                                                | Yuan Rui         | ✅         |
+| Integrate advanced features (vehicle dispatch, order processing)      | Yuan Rui         | ✅         |
 | Test core tool functions, Pinia Store and Vue components              | Lu Yulin         | ✅         |
 | Test application flow, boundary conditions and exceptions              | Lu Yulin         | ✅         |
 | Implement Jest for automated CI/CD testing                            | Lu Yulin         | ✅         |
 | Add test command to GitHub Actions pipeline                           | Lu Yulin         | ✅         |
-| Add time zone conversion and internationalization test cases          | Lu Yulin         | ❌         |
-| Perform stress tests on high-frequency API calls and big data rendering| Lu Yulin         | ❌         |
-| Implement Cypress end-to-end testing for full user workflows           | Lu Yulin         | ❌         |
-| Use axios-mock-adapter to mock backend APIs for reliable testing       | Lu Yulin         | ❌         |
-| Enhance API mocking coverage                                           | Lu Yulin         | ❌         |
-| Improve interaction testing (map marker clicks, popups)               | Lu Yulin         | ❌         |
-| Add boundary condition tests (empty data, invalid inputs)             | Lu Yulin         | ❌         |
-| Integrate E2E tests for full business flow (login→rental→payment→history)| Lu Yulin    | ❌         |
+| Add time zone conversion and internationalization test cases          | Lu Yulin         | ✅         |
+| Perform stress tests on high-frequency API calls and big data rendering| Lu Yulin         | ✅         |
+| Implement Cypress end-to-end testing for full user workflows           | Lu Yulin         | ✅         |
+| Use axios-mock-adapter to mock backend APIs for reliable testing       | Lu Yulin         | ✅         |
+| Enhance API mocking coverage                                           | Lu Yulin         | ✅         |
+| Improve interaction testing (map marker clicks, popups)               | Lu Yulin         | ✅         |
+| Add boundary condition tests (empty data, invalid inputs)             | Lu Yulin         | ✅         |
+| Integrate E2E tests for full business flow (login→rental→payment→history)| Lu Yulin    | ✅         |
 | Conduct market research and user demand analysis                      | Zhan Jiachen     | ✅         |
 | Investigate similar products and formulate plans                      | Zhan Jiachen     | ✅         |
 | Present development progress and prepare PPTs                         | Zhan Jiachen     | ✅         |
