@@ -309,3 +309,58 @@ Document Engineer: Li Qifeng
    - Schedule peer review for critical authentication modules
 
 ---
+
+## 9. Electric Scooter Rental System - Sprint Review Meeting
+
+**Date:** 2025-4-30  
+**Time:** 10:00 AM - 10:45 AM  
+**Attendees:**  
+- Scrum Master: **Zhan Jiachen**  
+- Frontend Engineer: **Yu Jinghao**  
+- Backend Engineer: **Yuan Rui**  
+- Test Engineer: **Lu Yulin**  
+- Document Engineer: **Li Qifeng**  
+
+### Completed Features
+
+#### 1. Long-term Rental Functionality
+- **Charger requirement:** Mandatory charger allocation for long-term rentals.
+- **Battery differential calculation:** Automatic fee adjustment based on battery level difference at return.
+- **Discount incentive:** Special pricing for long-term rentals to attract customers.
+
+#### 2. Localization & Language Support
+- Implemented **UK localization** (currency in GBP, date format DD/MM/YYYY).
+- Added **English/Chinese language toggle** across the system.
+
+#### 3. User Guidance & Legal Notices
+- Added two mandatory prompts:
+  1. **Pre-rental notice** displayed post-login/registration.
+  2. **Safety disclaimer**: 
+     - Helmets required (waiver of liability if ignored)
+     - Penalties for scooter damage (credit card binding enforced)
+     - Age restriction (users under 16 require guardian approval)
+
+#### 4. Insurance Recommendation
+- Integrated optional insurance purchase interface with **third-party international insurers**.
+- Non-intrusive "goodwill reminder" design for insurance offers.
+
+### Core System Implementation Status
+
+#### Booking System
+- **Random allocation** or **map-based selection** of scooters.
+- **Order history** with active/past rentals and manual termination capability.
+
+#### Issue Reporting
+- Automatic **scooter lockout** upon fault reporting (status: *Under Maintenance*).
+
+#### Geolocation Features
+- Real-time **scooter tracking** via integrated map.
+- **Current location pinning** with one-click functionality.
+
+#### Admin Dashboard
+| Module          | Capabilities                               |
+|-----------------|--------------------------------------------|
+| Analytics       | Revenue, rental duration distribution     |
+| User Management | User profiles, activity monitoring        |
+| Order Tracking  | Live/past orders, issue resolution        |
+| Scooter Control | Status updates, CRUD operations, GPS view |
